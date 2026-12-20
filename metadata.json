@@ -1,0 +1,6 @@
+{
+  "name": "StuGem",
+  "description": "High-density dark Android developer IDE with Prompt Composer, local MCP/HTTP bridge daemon, workspace diff & checkpoint engine, built-in editor/terminal, and 1-tap GitHub Push & Actions monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

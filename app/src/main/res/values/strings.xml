@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StuGem</string>
+    <string name="app_version">v0.1.0</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_code">Code</string>
+    <string name="nav_term">Term</string>
+    <string name="nav_git">Git</string>
+    <string name="nav_mcp">MCP</string>
+    <string name="settings_title">Settings</string>
+    <string name="preview_title">Localhost Preview</string>
+    <string name="ai_studio_status_pill">AI Studio Daily Quota</string>
+    <string name="zero_antigravity_note">Zero Antigravity quota used</string>
+    <string name="push_gate_banner_title">Build Complete — Push to GitHub?</string>
+    <string name="push_gate_button">Push to GitHub</string>
+    <string name="restore_checkpoint_label">Restore Last Checkpoint</string>
+    <string name="approve_and_run">Approve &amp; Run</string>
+    <string name="deny_command">Deny</string>
+    <string name="open_ai_studio">Copy &amp; Open AI Studio</string>
+    <string name="import_code_button">Import Code</string>
+    <string name="github_connected">GitHub Connected</string>
+    <string name="github_not_connected">GitHub Not Linked</string>
+</resources>
